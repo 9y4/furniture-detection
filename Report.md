@@ -15,3 +15,4 @@ I also faced some accuracy issues with furniture detection, which opened the doo
 What I Learned
 
 I learned how to process images, run a pretrained object detection model locally, understand confidence scores, and extract objects using bounding boxes and basic masks.
+-
